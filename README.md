@@ -165,5 +165,5 @@ This project is open-source. Feel free to use, modify and distribute for educati
 
 ## 👨‍💻 Built by
 
-**Zearex** — Web Development Agency  
+**Ibrahim Jarkas** — Web Development   
 🌐 [zearex.com](https://zearex.com) &nbsp;|&nbsp; 📧 ibrahimjarkascs@gmail.com
